@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ShopyBruno - Fintoc Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-content">
+        <div>
+          <h1>¡Bienvenido a ShopyBruno!</h1>
+          <p>Compra tus productos favoritos pagando con Fintoc 🇨🇱🏦</p>
+        </div>
+
+        <button class="cart-button" onclick="toggleCart()">
+          🛒 Cart
+          <span class="cart-count-badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="products" id="products-container">
+      <!-- Las tarjetas de productos se generan dinámicamente desde app.js -->
+    </main>
+
+    <section class="only-fintoc">
+      <p>
+        Medio de pago disponible: <strong>Fintoc</strong> (transferencia
+        bancaria)
+      </p>
+    </section>
+
+    <div id="cart-modal" class="cart-modal hidden">
+      <div class="cart-content">
+        <h2>Your Cart</h2>
+        <div id="cart-items" class="cart-items"></div>
+        <p id="cart-total" class="cart-total">Total: $0 CLP</p>
+
+        <div class="cart-actions">
+          <button class="primary-button" onclick="proceedToCheckout()">
+            Proceed to payment with Fintoc
+          </button>
+          <button class="secondary-button" onclick="clearCart()">
+            Empty Cart
+          </button>
+          <button class="secondary-button" onclick="toggleCart()">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

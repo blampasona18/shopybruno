@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Entornos virtuales de Python (por si acaso)
+venv/
+.env/
+.env.* 
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# SO / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Builds / coverage (por si en el futuro los usas)
+dist/
+coverage/
